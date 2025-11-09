@@ -1,0 +1,13 @@
+{
+  "name": "نيومارت أكاديمي | NEOMART Academy",
+  "short_name": "NEOMART",
+  "icons": [
+    { "src": "/favicon-16.png?v=2", "sizes": "16x16", "type": "image/png" },
+    { "src": "/favicon-32.png?v=2", "sizes": "32x32", "type": "image/png" },
+    { "src": "/apple-touch-icon.png?v=2", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+  ],
+  "theme_color": "#0B5FFF",
+  "background_color": "#FFFFFF",
+  "display": "standalone",
+  "start_url": "/"
+}
